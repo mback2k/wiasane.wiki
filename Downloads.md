@@ -1,3 +1,5 @@
+More information regarding individual releases can be found [here](https://github.com/mback2k/wiasane/releases).
+
 ### Alpha versions
 * 2014-05-18: [wiasane-v0.0.0.5.exe](https://wiasane.marc-hoersken.de/download/release/v0.0.0.5/wiasane-v0.0.0.5.exe)
 * 2014-03-17: [wiasane-v0.0.0.4.exe](https://wiasane.marc-hoersken.de/download/release/v0.0.0.4/wiasane-v0.0.0.4.exe)
