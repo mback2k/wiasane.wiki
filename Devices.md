@@ -4,7 +4,7 @@
 * HP Officejet J6424 All-in-One
 * HP Officejet J4680 All-in-One
 * HP PSC 1315s All-in-one
-
+* Umax S12 (SCSI)
 ### Probably working
 
 
